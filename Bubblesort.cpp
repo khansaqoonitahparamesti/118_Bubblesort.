@@ -84,4 +84,12 @@ void display(){
     cout << endl;
 }
 
+int main(){
+    input(); // Memanggil fungsi input untuk memasukkan data ke dalam array
+    bubbleSortArray(); // Memanggil fungsi bubbleSort untuk mengurutkan array
+    display(); // Memanggil fungsi display untuk menampilkan hasil pengurutan
+    system("pause"); // Menunggu pengguna untuk menekan tombol sebelum program selesai
+    return 0; // Mengembalikan nilai 0 untuk menandakan program selesai dengan sukses
+}
+
 
