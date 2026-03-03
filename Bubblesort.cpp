@@ -22,10 +22,10 @@ void input(){
     cout << "Masukkan elemen array: " << endl; 
     cout << "======================" << endl;
 
-    for (int i = 0; i < count; i++)
+    for (int j = 0; j < n; j++)
     {
-       cout << "Data ke-" << (i + 1) << ": "; // Output kedalam layar
-       cin >> arr[i]; // Input dari user untuk elemen dalam array
+       cout << "Data ke-" << (j + 1) << ": "; // Output kedalam layar
+       cin >> arr[j]; // Input dari user untuk elemen dalam array
     }
 
 
@@ -49,7 +49,7 @@ void bubbleSort(){
        }
        pass += 1; //step 4
 
-       count << "\nPass " << pass - 1 << ": "; // Output kedalam layar
+       cout<< "\nPass " << pass - 1 << ": "; // Output kedalam layar
          for (int k = 0; k < n; k++)
          {
              cout << arr[k] << " "; // Output kedalam layar
@@ -86,7 +86,7 @@ void display(){
 
 int main(){
     input(); // Memanggil fungsi input untuk memasukkan data ke dalam array
-    bubbleSortArray(); // Memanggil fungsi bubbleSort untuk mengurutkan array
+    bubbleSort(); // Memanggil fungsi bubbleSort untuk mengurutkan array
     display(); // Memanggil fungsi display untuk menampilkan hasil pengurutan
     system("pause"); // Menunggu pengguna untuk menekan tombol sebelum program selesai
     return 0; // Mengembalikan nilai 0 untuk menandakan program selesai dengan sukses
